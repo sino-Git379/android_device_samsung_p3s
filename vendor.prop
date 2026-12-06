@@ -1,0 +1,11 @@
+## vendor prop for p3s (S21 Ultra)
+
+## Fingerprint
+ro.vendor.fingerprint.force_calibrate=true   
+ro.vendor.fingerprint.sensor_location=720|2420|150
+ro.vendor.fingerprint.type=udfps
+
+## RIL
+ro.carrier=unknown
+ro.radio.noril=no
+vendor.rild.libpath=/vendor/lib64/libsec-ril.so
